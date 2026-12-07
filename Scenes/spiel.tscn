@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://c3bo38otaauov"]
+
+[ext_resource type="Texture2D" uid="uid://wkb8hb4ftesp" path="res://2D Fish Game Sprites/Unfinished Aquarium 2.png" id="1_ao38c"]
+[ext_resource type="PackedScene" uid="uid://c3hi1n4j2wxqb" path="res://Scenes/character_body_2d.tscn" id="2_u8xdy"]
+[ext_resource type="Script" uid="uid://bgg3ec5bvo5g4" path="res://Scenes/character_body_2d.gd" id="3_u8xdy"]
+[ext_resource type="PackedScene" uid="uid://c26kge7fpapgr" path="res://Scenes/character_body_2d.Second_fish.tscn" id="4_y8fqj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(509, 3)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
+size = Vector2(4, 251)
+
+[node name="Spiel" type="Node2D" unique_id=2015012218]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1604655051]
+texture = ExtResource("1_ao38c")
+
+[node name="Camera2D" type="Camera2D" parent="Sprite2D" unique_id=1849250624]
+position = Vector2(0, 1)
+zoom = Vector2(2.25, 2.55)
+
+[node name="TankWalls" type="StaticBody2D" parent="Sprite2D" unique_id=380153990]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/TankWalls" unique_id=488713278]
+position = Vector2(0.5, -125.5)
+shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Sprite2D/TankWalls" unique_id=1468940331]
+position = Vector2(-254, -0.5)
+shape = SubResource("RectangleShape2D_13qdw")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Sprite2D/TankWalls" unique_id=1525276620]
+position = Vector2(254, -0.5)
+shape = SubResource("RectangleShape2D_13qdw")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Sprite2D/TankWalls" unique_id=745296485]
+position = Vector2(0.5, 123.5)
+shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="TankPopulation" type="Node2D" parent="." unique_id=338781805]
+
+[node name="CharacterBody2D6" parent="TankPopulation" unique_id=1994729734 instance=ExtResource("4_y8fqj")]
+position = Vector2(-169, -97)
+
+[node name="CharacterBody2D7" parent="TankPopulation" unique_id=1104200195 instance=ExtResource("4_y8fqj")]
+position = Vector2(-91, 77)
+
+[node name="CharacterBody2D8" parent="TankPopulation" unique_id=831256515 instance=ExtResource("4_y8fqj")]
+position = Vector2(-108, -46)
+
+[node name="CharacterBody2D" parent="TankPopulation" unique_id=1716752191 instance=ExtResource("4_y8fqj")]
+position = Vector2(-4, -16)
+
+[node name="fish jish2" parent="TankPopulation" unique_id=1004494008 instance=ExtResource("2_u8xdy")]
+position = Vector2(97, -72)
+script = ExtResource("3_u8xdy")
+
+[node name="fish jish" parent="TankPopulation" unique_id=598690164 instance=ExtResource("2_u8xdy")]
+position = Vector2(-38, 47)
+script = ExtResource("3_u8xdy")
+
+[node name="fish jish3" parent="TankPopulation" unique_id=451231364 instance=ExtResource("2_u8xdy")]
+position = Vector2(43, -50)
+script = ExtResource("3_u8xdy")
+
+[node name="fish jish4" parent="TankPopulation" unique_id=2127647070 instance=ExtResource("2_u8xdy")]
+position = Vector2(91, 26)
+script = ExtResource("3_u8xdy")
