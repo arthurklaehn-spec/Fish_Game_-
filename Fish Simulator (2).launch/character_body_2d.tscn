@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://c3hi1n4j2wxqb"]
+
+[ext_resource type="Texture2D" uid="uid://dnjiqjf2h1oaw" path="res://2D Fish Game Sprites/Jish fish 1 (jewish fish).png" id="1_ymxaj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88kja"]
+atlas = ExtResource("1_ymxaj")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_it8n0"]
+atlas = ExtResource("1_ymxaj")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gbyq6"]
+atlas = ExtResource("1_ymxaj")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbq55"]
+atlas = ExtResource("1_ymxaj")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88kja")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_it8n0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gbyq6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbq55")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7f2x3"]
+size = Vector2(20, 9)
+
+[node name="fish jish" type="CharacterBody2D" unique_id=598690164]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=676156179]
+sprite_frames = SubResource("SpriteFrames_xrivr")
+autoplay = "default"
+frame_progress = 0.5698367
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=835099487]
+position = Vector2(2, -0.5)
+shape = SubResource("RectangleShape2D_7f2x3")
